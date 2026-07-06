@@ -1,0 +1,118 @@
+/* Google Fonts - Inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary-color: #2563eb;    /* Blue */
+    --secondary-color: #64748b;  /* Slate */
+    --dark-color: #0f172a;       /* Dark Blue-Black */
+    --light-bg: #f8fafc;         /* Soft Gray */
+    --white: #ffffff;
+    --transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--light-bg);
+    color: var(--dark-color);
+    line-height: 1.6;
+}
+
+/* --- Hero Banner --- */
+.hero-banner {
+    background: linear-gradient(135deg, var(--dark-color) 0%, #1e293b 100%);
+    padding: 120px 0 80px;
+    color: var(--white);
+    text-align: center;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+
+.hero-title {
+    font-weight: 800;
+    font-size: 3.5rem;
+    letter-spacing: -1px;
+    margin-bottom: 20px;
+}
+
+/* --- Card Component --- */
+.member-card {
+    background: var(--white);
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: var(--transition);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.member-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+    height: 300px;        /* ความสูงเดิมของคุณ */
+    object-fit: cover;    /* ให้ภาพเต็มกรอบ */
+    object-position: top; /* <--- เพิ่มบรรทัดนี้ เพื่อขยับภาพขึ้นไปแสดงด้านบน */
+}
+
+.card-body {
+    padding: 25px;
+    text-align: center;
+}
+
+.btn-view-profile {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-radius: 10px;
+    padding: 10px 25px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: var(--transition);
+}
+
+.btn-view-profile:hover {
+    background-color: #1d4ed8;
+    color: var(--white);
+}
+
+/* --- Resume Styling --- */
+.resume-header {
+    background: var(--white);
+    padding: 50px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.back-btn {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.back-btn:hover {
+    color: var(--primary-color);
+}
+
+.skill-bar-container {
+    background: #e2e8f0;
+    border-radius: 10px;
+    height: 8px;
+    margin-bottom: 20px;
+}
+
+.skill-bar-fill {
+    background: var(--primary-color);
+    height: 100%;
+    border-radius: 10px;
+}
+
+.section-title {
+    font-weight: 700;
+    border-left: 5px solid var(--primary-color);
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
